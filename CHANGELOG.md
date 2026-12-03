@@ -1,3 +1,7 @@
+## 3 December 2026: site search understands common abbreviations
+
+- The top-bar pathway search (`site.js`) and the directory search (`app.js`) now expand common UK primary care abbreviations and synonyms in both directions: "CKD" finds the chronic kidney disease chart, and "chronic obstructive pulmonary disease" finds the COPD charts. Short or easily confused abbreviations match by their full term only, never as loose substrings (so "MI" cannot match "migraine"). Shorthand that cannot be mapped safely is deliberately left unmapped: MS, DM, OD, BD, HR, SOB. No clinical wording changed
+
 ## 3 December 2026: last days of life – Sussex sources now marked expired
 
 - The Pan Sussex last-days-of-life guidance (SHCP APC V1.0) and the Sussex opioid conversion guide passed their expiry date at the end of November 2026 with no successor published. The Sussex doses and opioid conversion chart on the pathway are kept unchanged, now marked as coming from the expired documents (chart15.html step 4 text and the source lists on chart15.html and index.html). No doses changed. Decision by the site owner, 3 December 2026
