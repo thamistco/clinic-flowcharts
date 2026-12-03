@@ -28,8 +28,8 @@ let area='all';
 const q0=new URLSearchParams(location.search).get('q');
 if(q0)search.value=q0;
 function filter(){
-  const q=search.value.toLowerCase().trim();const groups=abbrGroups(q);let n=0;
-  cards.forEach(c=>{const hay=(c.dataset.search+' '+c.dataset.groupLabel+' '+c.querySelector('h4').textContent).toLowerCase();const match=groups.every(g=>g.some(alt=>hay.includes(alt)))&&(area==='all'||c.dataset.group===area);c.hidden=!match;if(match)n++});
+  const q=search.value.toLowerCase().trim();const qgroups=abbrGroups(q);let n=0;
+  cards.forEach(c=>{const hay=(c.dataset.search+' '+c.dataset.groupLabel+' '+c.querySelector('h4').textContent).toLowerCase();const match=qgroups.every(g=>g.some(alt=>hay.includes(alt)))&&(area==='all'||c.dataset.group===area);c.hidden=!match;if(match)n++});
   groups.forEach(g=>{g.hidden=!g.querySelector('article:not([hidden])')});
   document.querySelector('#count').textContent=`${n} of ${cards.length} entries`;
   document.querySelector('#empty').hidden=n>0;
