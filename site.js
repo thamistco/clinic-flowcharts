@@ -8,12 +8,33 @@
 
   /* ---- 1. pathway search in the top bar ---- */
   var form=d.querySelector('.sh-search'),q=form&&form.querySelector('input'),list=form&&form.querySelector('.sh-results');
+  /* Abbreviation and synonym map (added 3 December 2026): common UK primary care shorthand.
+     Single tokens expand to full terms; multi-word phrases map back to the shorthand.
+     Alternatives shorter than 3 characters are never used for substring matching (so "mi" never hits "migraine").
+     Ambiguous shorthand that cannot be mapped safely is deliberately omitted: MS, DM, OD, BD, HR, SOB. */
+  var ABBR={"af":["atrial fibrillation"],"ckd":["chronic kidney disease"],"copd":["chronic obstructive pulmonary disease"],"t2dm":["type 2 diabetes"],"t2d":["type 2 diabetes"],"hrt":["hormone replacement therapy","menopause"],"cvd":["cardiovascular"],"acs":["acute coronary syndrome","chest pain"],"mi":["myocardial infarction","heart attack","chest pain"],"hf":["heart failure"],"bp":["blood pressure","hypertension"],"gord":["reflux","dyspepsia"],"gerd":["reflux","dyspepsia"],"ibs":["irritable bowel syndrome"],"uti":["urinary tract infection"],"sti":["sexually transmitted infection"],"lrti":["pneumonia","chest infection","cough"],"urti":["sore throat","sinusitis","cough"],"tia":["transient ischaemic attack","stroke"],"dvt":["deep vein thrombosis"],"pe":["pulmonary embolism"],"cva":["stroke","cerebrovascular"],"oa":["osteoarthritis"],"ra":["rheumatoid arthritis","rheumatoid"],"adhd":["attention deficit hyperactivity"],"asd":["autism"],"ecg":["electrocardiogram"],"tft":["thyroid function","thyroid"],"fbc":["full blood count","anaemia"],"hba1c":["diabetes"],"egfr":["kidney"],"psa":["prostate"],"gtn":["glyceryl trinitrate"],"ppi":["proton pump","dyspepsia"],"nsaid":["anti-inflammatory"],"nsaids":["anti-inflammatory"],"doac":["apixaban","rivaroxaban","anticoagulant"],"ssri":["antidepressant","depression"],"snri":["antidepressant","depression"],"cocp":["combined oral contraceptive","contraception"],"pop":["progestogen","contraception"],"iud":["intrauterine","contraception"],"ius":["intrauterine","contraception"],"larc":["contraception"],"sglt2":["diabetes"],"hmb":["heavy menstrual bleeding","heavy periods"],"bph":["prostatic","urinary"],"ed":["erectile dysfunction","impotence"],"aom":["otitis media","ear infection"],"rsv":["bronchiolitis"],"bcc":["basal cell","skin lesion"],"scc":["squamous","skin lesion"],"tloc":["transient loss of consciousness","blackout"],"nstemi":["acute coronary syndrome","chest pain"],"stemi":["acute coronary syndrome","chest pain"],"cholesterol":["statin","cardiovascular"]};
+  var ABBR_PHRASES=[["chronic obstructive pulmonary disease",["copd"]],["chronic kidney disease",["ckd"]],["hormone replacement therapy",["hrt","menopause"]],["heavy menstrual bleeding",["hmb"]],["acute coronary syndrome",["acs","chest pain"]],["sexually transmitted infection",["sti"]],["urinary tract infection",["uti"]],["deep vein thrombosis",["dvt"]],["transient ischaemic attack",["tia","stroke"]],["irritable bowel syndrome",["ibs"]],["atrial fibrillation",["atrial fibrillation"]],["blood pressure",["hypertension"]],["heart attack",["acute coronary syndrome","chest pain","myocardial infarction"]],["chest infection",["pneumonia","cough"]],["erectile dysfunction",["impotence"]],["proton pump inhibitor",["ppi","dyspepsia"]]];
+  function abbrGroups(v){
+    var groups=[],rest=' '+v+' ';
+    ABBR_PHRASES.forEach(function(pair){
+      if(rest.indexOf(' '+pair[0]+' ')>-1){
+        var g=pair[1].filter(function(a){return a.length>=3;});g.push(pair[0]);groups.push(g);
+        rest=rest.split(' '+pair[0]+' ').join(' ');
+      }
+    });
+    rest.split(' ').forEach(function(p){
+      if(!p)return;
+      if(ABBR[p]){var g=ABBR[p].filter(function(a){return a.length>=3;});if(p.length>=3)g.push(p);groups.push(g);}
+      else groups.push([p]);
+    });
+    return groups;
+  }
   function norm(s){return (s||'').toLowerCase().replace(/&amp;/g,'&').replace(/[^a-z0-9&]+/g,' ').trim();}
   DATA.forEach(function(r){r.k=norm(r.t+' '+(GROUPS[r.g]||'')+' '+r.c+' '+r.s);});
   function render(){
     var v=norm(q.value);if(!v){list.hidden=true;return;}
-    var parts=v.split(' '),hits=DATA.filter(function(r){return parts.every(function(p){return r.k.indexOf(p)>-1;});});
-    hits.sort(function(a,b){return (norm(a.t).indexOf(parts[0])===0?0:1)-(norm(b.t).indexOf(parts[0])===0?0:1);});
+    var groups=abbrGroups(v),hits=DATA.filter(function(r){return groups.every(function(g){return g.some(function(a){return r.k.indexOf(a)>-1;});});});
+    var first=v.split(' ')[0];hits.sort(function(a,b){return (norm(a.t).indexOf(first)===0?0:1)-(norm(b.t).indexOf(first)===0?0:1);});
     list.innerHTML='';
     if(!hits.length){var li=d.createElement('li');li.className='r-none';li.textContent='No pathway matches. Press Enter to search the full directory.';list.appendChild(li);}
     hits.slice(0,12).forEach(function(r){
