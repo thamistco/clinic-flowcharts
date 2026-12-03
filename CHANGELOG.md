@@ -1,3 +1,7 @@
+## 3 December 2026: last days of life – Sussex sources now marked expired
+
+- The Pan Sussex last-days-of-life guidance (SHCP APC V1.0) and the Sussex opioid conversion guide passed their expiry date at the end of November 2026 with no successor published. The Sussex doses and opioid conversion chart on the pathway are kept unchanged, now marked as coming from the expired documents (chart15.html step 4 text and the source lists on chart15.html and index.html). No doses changed. Decision by the site owner, 3 December 2026
+
 ## 3 December 2026: T2DM step 5 – tirzepatide and breastfeeding correction
 
 - `chart.html` T2DM step 5: the blanket “do not use … when breastfeeding” no longer covers tirzepatide. The Mounjaro SmPC (section 4.6) says tirzepatide could be considered for use during breastfeeding, and the MHRA/GOV.UK GLP-1 guidance (updated November 2026) reflects this; other GLP-1 receptor agonists (including semaglutide and liraglutide) remain not recommended when breastfeeding. Pregnancy and trying-to-conceive advice unchanged. Wording only; no doses changed
