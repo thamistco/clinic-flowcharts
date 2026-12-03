@@ -1,3 +1,7 @@
+## 3 December 2026: T2DM step 5 – tirzepatide and breastfeeding correction
+
+- `chart.html` T2DM step 5: the blanket “do not use … when breastfeeding” no longer covers tirzepatide. The Mounjaro SmPC (section 4.6) says tirzepatide could be considered for use during breastfeeding, and the MHRA/GOV.UK GLP-1 guidance (updated November 2026) reflects this; other GLP-1 receptor agonists (including semaglutide and liraglutide) remain not recommended when breastfeeding. Pregnancy and trying-to-conceive advice unchanged. Wording only; no doses changed
+
 ## 25 November 2026: hyponatraemia CKS definitions link
 
 - Replaced the retired CKS link https://cks.nice.org.uk/topics/hyponatraemia/definition/definition/ with https://cks.nice.org.uk/topics/hyponatraemia/background-information/definition/ in `sources.json` and `index.html`; confirmed loading 25 November 2026 (CKS topic last revised October 2025). Citation only; no clinical text changed
