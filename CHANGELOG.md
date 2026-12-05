@@ -1,3 +1,7 @@
+## 5 December 2026: haemorrhoids – CKS management citations updated to November 2026
+
+- `chart8.html` haemorrhoids: the three citations of the CKS haemorrhoids management pages (steps 3 and 5 and the source list) now say last revised November 2026. CKS revised the topic in November 2026 (minor reorganisation and a new pregnancy section; CKS reports no major change to recommendations); the points the chart cites were re-checked against the revised pages and still match. Labels only; no clinical text changed. The CKS summary and topical-preparations prescribing pages are still July 2021 and keep their labels. Decision by the site owner, 5 December 2026
+
 ## 3 December 2026: site search understands common abbreviations
 
 - The top-bar pathway search (`site.js`) and the directory search (`app.js`) now expand common UK primary care abbreviations and synonyms in both directions: "CKD" finds the chronic kidney disease chart, and "chronic obstructive pulmonary disease" finds the COPD charts. Short or easily confused abbreviations match by their full term only, never as loose substrings (so "MI" cannot match "migraine"). Shorthand that cannot be mapped safely is deliberately left unmapped: MS, DM, OD, BD, HR, SOB. No clinical wording changed
