@@ -1,3 +1,7 @@
+## 5 December 2026: haemorrhoids – step 1 pregnancy referral sentence corrected
+
+- `chart8.html` haemorrhoids step 1: the sentence claiming CKS has no separate pregnancy referral advice was out of date after CKS's November 2026 revision. It now reads: for pregnancy, CKS (management, last revised November 2026) advises considering referral to secondary care if symptoms are severe despite simple measures, and after delivery advising return for review, and possibly referral, if symptoms are not improving. One sentence replaced; nothing else changed. Decision by the site owner, 5 December 2026
+
 ## 5 December 2026: haemorrhoids – CKS management citations updated to November 2026
 
 - `chart8.html` haemorrhoids: the three citations of the CKS haemorrhoids management pages (steps 3 and 5 and the source list) now say last revised November 2026. CKS revised the topic in November 2026 (minor reorganisation and a new pregnancy section; CKS reports no major change to recommendations); the points the chart cites were re-checked against the revised pages and still match. Labels only; no clinical text changed. The CKS summary and topical-preparations prescribing pages are still July 2021 and keep their labels. Decision by the site owner, 5 December 2026
