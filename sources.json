@@ -4647,7 +4647,8 @@
     "checked": "6 December 2026"
    }
   ],
-  "status": "new 6 December 2026 - automated source checks only; not clinical validation"
+  "status": "new 6 December 2026 - automated source checks only; not clinical validation",
+  "emis_template": "emis.html#angina"
  },
  {
   "slug": "chickenpox",
@@ -4680,6 +4681,7 @@
     "checked": "6 December 2026"
    }
   ],
-  "status": "new 6 December 2026 - automated source checks only; not clinical validation"
+  "status": "new 6 December 2026 - automated source checks only; not clinical validation",
+  "emis_template": "emis.html#chickenpox"
  }
 ]
