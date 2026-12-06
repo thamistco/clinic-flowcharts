@@ -4615,5 +4615,71 @@
   ],
   "emis_template": "emis.html#sti-testing",
   "status": "new 24 November 2026 - drafted from cited UK guidance; automated source checks only; not clinical validation"
+ },
+ {
+  "slug": "angina",
+  "name": "Stable angina: management after diagnosis",
+  "code": "NICE CKS · CG126 · BNF",
+  "link": "https://cks.nice.org.uk/topics/angina/",
+  "resources": [
+   {
+    "title": "CKS angina: management of stable angina",
+    "url": "https://cks.nice.org.uk/topics/angina/management/management-of-stable-angina/"
+   },
+   {
+    "title": "NICE CG126: stable angina",
+    "url": "https://www.nice.org.uk/guidance/cg126"
+   }
+  ],
+  "category": "Long-term care",
+  "link_check": "Step wording and every number checked by automated comparison against the cited sources 6 December 2026; not clinical validation",
+  "checked": "2026-12-06",
+  "review_copy": "chart16.html#angina",
+  "patient_information": [
+   {
+    "name": "NHS: angina",
+    "url": "https://www.nhs.uk/conditions/angina/",
+    "checked": "6 December 2026"
+   },
+   {
+    "name": "British Heart Foundation: angina",
+    "url": "https://www.bhf.org.uk/informationsupport/conditions/angina",
+    "checked": "6 December 2026"
+   }
+  ],
+  "status": "new 6 December 2026 - automated source checks only; not clinical validation"
+ },
+ {
+  "slug": "chickenpox",
+  "name": "Chickenpox: management in children and adults",
+  "code": "NICE CKS · BNFC",
+  "link": "https://cks.nice.org.uk/topics/chickenpox/",
+  "resources": [
+   {
+    "title": "CKS chickenpox: child or adult",
+    "url": "https://cks.nice.org.uk/topics/chickenpox/management/child-or-adult/"
+   },
+   {
+    "title": "CKS chickenpox: exposure to chickenpox",
+    "url": "https://cks.nice.org.uk/topics/chickenpox/management/exposure-to-chickenpox/"
+   }
+  ],
+  "category": "Acute & other",
+  "link_check": "Step wording and every number checked by automated comparison against the cited sources 6 December 2026; not clinical validation",
+  "checked": "2026-12-06",
+  "review_copy": "chart16.html#chickenpox",
+  "patient_information": [
+   {
+    "name": "NHS: chickenpox",
+    "url": "https://www.nhs.uk/conditions/chickenpox/",
+    "checked": "6 December 2026"
+   },
+   {
+    "name": "RCOG: chickenpox and pregnancy",
+    "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/chickenpox-and-pregnancy/",
+    "checked": "6 December 2026"
+   }
+  ],
+  "status": "new 6 December 2026 - automated source checks only; not clinical validation"
  }
 ]
