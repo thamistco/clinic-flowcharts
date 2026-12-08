@@ -1,3 +1,81 @@
+## 8 December 2026: step-by-step explanations instead of guideline pointers
+
+AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. Change approved by the site owner, 8 December 2026.
+
+An audit of all 670 steps found 103 that pointed to a guideline instead of saying what to do, or were very short. The steps below were rewritten from the live NICE text (opened 8 December 2026) so each one states the actions, thresholds and options, with the recommendation number after each point. No new doses were added except where NICE prints them in the guideline itself (NG120 and NG153 antibiotic tables, NG145 levothyroxine starting doses, labelled for BNF confirmation). Every number in the new text was re-checked against the cited recommendation.
+
+Corrections found on the way:
+- `chart7.html` mental-health-review step 5 cited the perinatal mental health guideline as NG192 (that is the caesarean birth guideline); now CG192.
+- `hypertension.html` step 16 cited an "October 2026 NG136 amendment" that does not exist; removed.
+- `chart.html` thyroid step 5 pointed to a "full BNF card" that is not on the page; it now gives the NG145 starting doses with a BNF check note.
+- `chart.html` back pain step 3 now notes NICE withdrew NG59 1.2.13 and 1.2.14 (psychological therapy, combined programmes) in July 2026.
+
+Not changed: shoulder and knee history steps, PMR, and other steps that depend on NICE CKS, which could not be opened from the review workspace; steps flagged short that already state the full recommendation (for example NG12 breast, PSA, FIT and SCC referral steps).
+
+- `hypertension.html` steps s1, s2, s4, s6, s7, s8, s11, s12, s13, s14, s15, s16, s17 and three learning-panel excerpts: recommendation-number lists ("Covers NG136 recommendations: …") replaced with the actual diagnosis, risk-assessment, treatment-decision, step 1–4 drug-class, target and referral instructions. Source: NICE NG136, last updated 26 February 2026. Removed the claim that an October 2026 NG136 amendment exists: NG136's update information lists nothing after February 2026.
+- `chart.html` af-s1: now explains the actions, thresholds and options in the step itself. Source: NG196 1.1.1–1.1.3 (last updated 30 Jun 2021).
+- `chart.html` af-s3: now explains the actions, thresholds and options in the step itself. Source: NG196 1.3.1–1.3.2.
+- `chart.html` af-s6: now explains the actions, thresholds and options in the step itself. Source: NG196 1.6.5–1.6.8, 1.6.10–1.6.14.
+- `chart.html` heart-failure-s1: now explains the actions, thresholds and options in the step itself. Source: NG106 1.2.1–1.2.7 (last updated 3 Sep 2025).
+- `chart.html` heart-failure-s3: now explains the actions, thresholds and options in the step itself. Source: NG106 1.4.1–1.4.4, 1.4.9, 1.4.11, 1.4.12.
+- `chart.html` heart-failure-s7: now explains the actions, thresholds and options in the step itself. Source: NG106 1.9.1, 1.9.10, 1.9.11, 1.11.1, 1.1.3.
+- `chart.html` uti-s1: now explains the actions, thresholds and options in the step itself. Source: NG109 1.1.16, 1.1.17 (published 31 Oct 2018).
+- `chart.html` uti-s2: now explains the actions, thresholds and options in the step itself. Source: NG109 1.1.2, 1.1.3.
+- `chart.html` uti-s4: now explains the actions, thresholds and options in the step itself. Source: NG109 1.1.13, 1.1.14.
+- `chart.html` uti-s6: now explains the actions, thresholds and options in the step itself. Source: NG109 1.1.15, 1.1.4.
+- `chart.html` copd-s2: now explains the actions, thresholds and options in the step itself. Source: NG115 1.2.4, 1.2.6, 1.2.9, 1.2.83, 1.2.87 (last updated 26 Jul 2019).
+- `chart.html` copd-s3: now explains the actions, thresholds and options in the step itself. Source: NG115 1.2.10, 1.2.11, 1.2.8, 1.2.12; Terms used (asthmatic features).
+- `chart.html` copd-s5: now explains the actions, thresholds and options in the step itself. Source: NG115 1.2.13–1.2.17.
+- `chart.html` cough-s1: now explains the actions, thresholds and options in the step itself. Source: NG250 1.2.4, 1.2.5, 1.2.6 (published 2 Sep 2025).
+- `chart.html` cough-s3: now explains the actions, thresholds and options in the step itself. Source: NG250 1.2.3, 1.2.11.
+- `chart.html` cough-s5: now explains the actions, thresholds and options in the step itself. Source: NG250 1.6.3, 1.6.6.
+- `chart.html` ckd-s4: now explains the actions, thresholds and options in the step itself. Source: NG203 1.6.1, 1.6.2, 1.6.4 (last updated 24 Nov 2021); NG136 table 2.
+- `chart.html` t2dm-s2: now explains the actions, thresholds and options in the step itself. Source: NG28 1.13.1, 1.13.2, 1.14.1, 1.14.2, 1.20.2, 1.21.1–1.21.2 (last updated 18 Feb 2026).
+- `chart.html` thyroid-s2: now explains the actions, thresholds and options in the step itself. Source: NG145 1.2.1–1.2.7, 1.2.11 (last updated 12 Oct 2023).
+- `chart.html` thyroid-s3: now explains the actions, thresholds and options in the step itself. Source: NG145 1.2.8–1.2.10.
+- `chart.html` thyroid-s4: now explains the actions, thresholds and options in the step itself. Source: NG145 1.3.1, 1.3.3–1.3.5.
+- `chart.html` thyroid-s5: now explains the actions, thresholds and options in the step itself. Source: NG145 1.3.6, 1.3.7 (doses as written by NICE; BNF not reachable from review workspace – UNVERIFIED against BNF).
+- `chart.html` thyroid-s6: now explains the actions, thresholds and options in the step itself. Source: NG145 1.4.1, 1.4.2, 1.4.4.
+- `chart.html` thyroid-s7: now explains the actions, thresholds and options in the step itself. Source: NG145 1.4.3, 1.5.3–1.5.4.
+- `chart.html` dyspepsia-s2: now explains the actions, thresholds and options in the step itself. Source: CG184 1.2.1–1.2.3 (last updated 18 Oct 2019).
+- `chart.html` dyspepsia-s4: now explains the actions, thresholds and options in the step itself. Source: CG184 1.6.1–1.6.10.
+- `chart.html` depression-s3: now explains the actions, thresholds and options in the step itself. Source: NG222 1.5.1–1.5.3, table 1 (published 29 Jun 2022).
+- `chart.html` depression-s4: now explains the actions, thresholds and options in the step itself. Source: NG222 1.6.1, table 2, 1.4.3.
+- `chart.html` back-pain-s1: now explains the actions, thresholds and options in the step itself. Source: NG59 1.1.1 (last updated 29 Jul 2026).
+- `chart.html` back-pain-s2: now explains the actions, thresholds and options in the step itself. Source: NG59 1.1.2–1.1.6.
+- `chart.html` back-pain-s3: now explains the actions, thresholds and options in the step itself. Source: NG59 1.2.1–1.2.12, 1.2.15 (1.2.13/1.2.14 removed July 2026).
+- `chart.html` back-pain-s5: now explains the actions, thresholds and options in the step itself. Source: NG59 1.2.16–1.2.21.
+- `chart.html` back-pain-s6: now explains the actions, thresholds and options in the step itself. Source: NG59 1.3.5–1.3.8.
+- `chart.html` osteoarthritis-s1: now explains the actions, thresholds and options in the step itself. Source: NG226 1.1.1, 1.1.2, 1.2.2 (published 19 Oct 2022).
+- `chart.html` osteoarthritis-s2: now explains the actions, thresholds and options in the step itself. Source: NG226 1.3.1–1.3.4, 1.3.6–1.3.10.
+- `chart.html` osteoarthritis-s3: now explains the actions, thresholds and options in the step itself. Source: NG226 1.3.5.
+- `chart.html` osteoarthritis-s5: now explains the actions, thresholds and options in the step itself. Source: NG226 1.4.5–1.4.7, 1.4.9, 1.4.10.
+- `chart.html` gout-s1: now explains the actions, thresholds and options in the step itself. Source: NG219 1.1.1–1.1.6 (published 9 Jun 2022).
+- `chart.html` gout-s2: now explains the actions, thresholds and options in the step itself. Source: NG219 1.1.7–1.1.9.
+- `chart.html` gout-s7: now explains the actions, thresholds and options in the step itself. Source: NG219 1.5.11–1.5.15, 1.6.1.
+- `chart.html` menopause-s1: now explains the actions, thresholds and options in the step itself. Source: NG23 1.3.1–1.3.6 (last updated 15 Apr 2026).
+- `chart.html` menopause-s2: now explains the actions, thresholds and options in the step itself. Source: NG23 1.4.1–1.4.8.
+- `chart.html` menopause-s8: now explains the actions, thresholds and options in the step itself. Source: NG23 1.9.1–1.9.3, 1.4.3, 1.8.4.
+- `chart.html` contraception-s1: now explains the actions, thresholds and options in the step itself. Source: NICE CG30 1.1.1.1–1.1.1.2, 1.1.2.2–1.1.2.3 (last updated 2 Jul 2019).
+- `chart.html` contraception-s2: now explains the actions, thresholds and options in the step itself. Source: NICE CG30 1.1.2.1.
+- `chart.html` contraception-s3: now explains the actions, thresholds and options in the step itself. Source: NICE CG30 1.1.3.1–1.1.3.7; CoSRH UKMEC 2025 table 1 (category definitions).
+- `chart.html` contraception-s4: now explains the actions, thresholds and options in the step itself. Source: NICE CG30 1.1.4.1–1.1.4.3.
+- `chart.html` fever-child-s1: now explains the actions, thresholds and options in the step itself. Source: NG143 1.2.1, 1.4.2, 1.2.2 (last updated 26 Nov 2021).
+- `chart.html` fever-child-s6: now explains the actions, thresholds and options in the step itself. Source: NG143 1.4.5, 1.6.1–1.6.6, 1.7.1–1.7.3.
+- `chart.html` knee-s5: now explains the actions, thresholds and options in the step itself. Source: Navigation only: links to this site's own condition charts (no new clinical claims).
+- `chart2.html` acute-cough-s1: now explains the actions, thresholds and options in the step itself. Source: NG120 1.1.2–1.1.4, 1.1.19 (published 7 Feb 2019).
+- `chart2.html` acute-cough-s2: now explains the actions, thresholds and options in the step itself. Source: NG120 1.1.1, 1.1.5.
+- `chart2.html` acute-cough-s5: now explains the actions, thresholds and options in the step itself. Source: NG120 1.1.14, 1.1.17, 1.3.1 table 1.
+- `chart2.html` otitis-media-s2: now explains the actions, thresholds and options in the step itself. Source: NG91 1.1.1–1.1.3, 1.1.6 (last updated 11 Mar 2022).
+- `chart2.html` otitis-media-s4: now explains the actions, thresholds and options in the step itself. Source: NG91 1.1.8–1.1.11.
+- `chart2.html` sinusitis-s2: now explains the actions, thresholds and options in the step itself. Source: NG79 1.1.1–1.1.3 (published 27 Oct 2017).
+- `chart2.html` sinusitis-s4: now explains the actions, thresholds and options in the step itself. Source: NG79 1.1.5–1.1.7; NG79 Symptoms and signs.
+- `chart2.html` impetigo-s4: now explains the actions, thresholds and options in the step itself. Source: NG153 1.1.5, 1.1.16, table 1 (published 26 Feb 2020).
+- `chart2.html` impetigo-s6: now explains the actions, thresholds and options in the step itself. Source: NG153 1.1.13, 1.1.14, 1.1.16.
+- `chart9.html` sepsis-adult-s5: now explains the actions, thresholds and options in the step itself. Source: NG253 1.7.10, 1.14.1, 1.14.2 (last updated 23 Sep 2026).
+- `chart7.html` mental-health-review-s5: now explains the actions, thresholds and options in the step itself. Source: NG222 1.2.7, 1.4.1 (published 29 Jun 2022).
+- `chart11.html` heavy-periods-s1: now explains the actions, thresholds and options in the step itself. Source: NG88 1.2.1, 1.3.1, 1.3.2 (last updated 7 Jul 2026); NG12 1.5.12, 1.5.14, 1.5.16 (last updated 15 Apr 2026).
+
 ## 5 December 2026: haemorrhoids – step 1 pregnancy referral sentence corrected
 
 - `chart8.html` haemorrhoids step 1: the sentence claiming CKS has no separate pregnancy referral advice was out of date after CKS's November 2026 revision. It now reads: for pregnancy, CKS (management, last revised November 2026) advises considering referral to secondary care if symptoms are severe despite simple measures, and after delivery advising return for review, and possibly referral, if symptoms are not improving. One sentence replaced; nothing else changed. Decision by the site owner, 5 December 2026
