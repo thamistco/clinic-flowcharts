@@ -1,3 +1,12 @@
+## 8 December 2026: installable phone app and site logo
+
+Approved by the site owner, 8 December 2026, to go live without a review round.
+
+- New site logo (a medical cross flowing into a small flowchart, white on the brand green): `icons/icon.svg` plus PNG icons at 32, 180, 192 and 512 px, including a maskable 512 px icon for Android. No names or identifying details in the artwork.
+- New `manifest.webmanifest` ("Primary care pathways") so the site can be installed to a phone home screen as an app. On Android: open the site in Chrome, then the browser menu and "Add to Home screen" or "Install app".
+- New `sw.js` service worker: pages are fetched network-first so the installed app still picks up updated charts, with a cache only as an offline fallback; static assets are cache-first. The public review draft banner and all labelling are unchanged.
+- All 20 pages (via `_includes/emis-p1.html` for the EMIS page) now link the manifest, theme colour and icons and register the service worker.
+
 ## 8 December 2026: step-by-step explanations instead of guideline pointers
 
 AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. Change approved by the site owner, 8 December 2026.
