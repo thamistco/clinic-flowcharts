@@ -1,3 +1,7 @@
+## 8 December 2026: methadone starting doses now cited to the BNF
+
+The site owner confirmed the BNF indication headings for the three methadone starting-dose lines (adjunct in treatment of opioid dependence; if tolerance low or not known; if tolerance high, under expert supervision). `chart17.html#opioid-dependence` step 5 now cites the BNF for 10–30 mg, 10–20 mg and up to 40 mg daily alongside the Orange Book (4.4.7.1), which gives the same ranges, and the gap note is removed.
+
 ## 8 December 2026: new addiction charts; alcohol, smoking and obesity updated
 
 AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. Requested by the site owner, 8 December 2026, with publish approval waived for this request only.
@@ -21,7 +25,7 @@ Marked Unresolved (both positions shown, no recommendation made):
 - Alcohol community-withdrawal AUDIT threshold: CG115 says 20 or more; DHSC says over 20.
 - Thiamine prophylaxis doses differ between DHSC (50 mg four times daily; IM for high risk), BNF and CKS.
 
-Gaps left as gaps: the BNF methadone text supplied for checking had its three starting-dose lines without indication headings, so methadone starting doses are cited to the Orange Book (4.4.7.1) only; lofexidine has no licensed medicine listed in the BNF, so no dose is shown. BNF and CKS pages could not be fetched from the review environment; their text was supplied by the site owner from the live pages on 8 December 2026.
+Gaps left as gaps: lofexidine has no licensed medicine listed in the BNF, so no dose is shown. BNF and CKS pages could not be fetched from the review environment; their text was supplied by the site owner from the live pages on 8 December 2026.
 
 ## 8 December 2026: service worker fixes for the phone app
 
