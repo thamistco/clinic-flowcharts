@@ -1,3 +1,17 @@
+## 8 December 2026 (review branch, not live): BNF and CKS checks of the step rewrites
+
+AI-assisted review, not clinical sign-off. Awaiting the site owner's approval before merging.
+
+Source text: plain-text captures of the live BNF and CKS pages, taken 8 December 2026 and supplied by the owner's side (these sites cannot be opened from the review workspace). The BNF pages show no last-updated date.
+
+- `chart.html` thyroid-s5: BNF levothyroxine amounts match NG145. Removed "the BNF could not be opened". Added BNF titration (25 micrograms every 4 weeks, maintenance 50–200 micrograms) and timing (30–60 minutes before breakfast, caffeine or other medicines). Notes NG145 "65 and over" versus BNF "elderly".
+- `chart2.html` acute-cough-s5: all four adult doses match the BNF; says so. Children's doses (NG120 table 2) not yet checked against the BNFC.
+- `chart2.html` impetigo-s4: doses match; course length reworded so the NG153 5-day course (extendable to 7) clearly applies to all three antibiotics, which agrees with the BNF's 5–7 days. Children's doses not yet checked.
+- `chart.html` shoulder-s3: expanded to the CKS history, examination and investigation lists (CKS last revised November 2022).
+- `chart.html` knee-s2: expanded to the CKS history and examination lists, including swelling timing, the 4-step Ottawa rule and the advice against meniscal tests in primary care (CKS last revised August 2022).
+- `chart4.html` joint-pain-s10 (PMR): CKS baseline blood panel already matched. Added CKS core features, markers, GCA features, extra tests and referral criteria. SOURCE CONFLICT shown: CKS 15 mg diagnostic trial (20 mg if partial response) versus BSR 2026 12.5–15 mg start (maximum 25 mg, no diagnostic trial); left for the clinician.
+- shoulder-s5: capture confirms the step's statement that bloods and X-rays are not usually needed; no change.
+
 ## 8 December 2026: step-by-step explanations instead of guideline pointers
 
 AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. Change approved by the site owner, 8 December 2026.
