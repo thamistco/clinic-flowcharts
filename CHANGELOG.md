@@ -11,6 +11,7 @@ Source text: plain-text captures of the live BNF and CKS pages, taken 8 December
 - `chart.html` knee-s2: expanded to the CKS history and examination lists, including swelling timing, the 4-step Ottawa rule and the advice against meniscal tests in primary care (CKS last revised August 2022).
 - `chart4.html` joint-pain-s10 (PMR): CKS baseline blood panel already matched. Added CKS core features, markers, GCA features, extra tests and referral criteria. SOURCE CONFLICT shown: CKS 15 mg diagnostic trial (20 mg if partial response) versus BSR 2026 12.5–15 mg start (maximum 25 mg, no diagnostic trial); left for the clinician.
 - shoulder-s5: capture confirms the step's statement that bloods and X-rays are not usually needed; no change.
+- `chart2.html` acute-cough-s5 and impetigo-s4: children's doses added from NG120 table 2 and NG153 table 2. All match the BNFC captures of 8 December 2026 (amoxicillin, clarithromycin, erythromycin, doxycycline; flucloxacillin, clarithromycin, erythromycin). Only label differences: BNFC "1–23 months" versus NICE "1 month to 1 year" for erythromycin, and BNFC 5–7 days versus NICE 5 days extendable to 7 for impetigo. Neonatal flucloxacillin doses (BNFC only) are not added.
 
 ## 8 December 2026: installable phone app and site logo
 
