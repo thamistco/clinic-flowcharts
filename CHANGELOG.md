@@ -1,3 +1,28 @@
+## 8 December 2026: new addiction charts; alcohol, smoking and obesity updated
+
+AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. Requested by the site owner, 8 December 2026, with publish approval waived for this request only.
+
+New page `chart17.html` (Addiction: drugs, prescribed medicines and gambling), with four pathways, matching EMIS prompt sets, directory cards, search entries and `sources.json` entries:
+- `#opioid-dependence`: heroin and other illicit opioids in general practice: overdose and naloxone, pregnancy, temporary residents, assessment, harm reduction, referral, shared-care opioid substitution treatment, monitoring, pain, travel, detoxification and relapse. Kept separate from the existing prescribed-opioid chart (`chart8.html#opioid-tapering`), which it links to.
+- `#benzodiazepines`: benzodiazepine and Z-drug dependence: review, planned withdrawal, diazepam switching and equivalents, taper schedules, review after each reduction, and what to do if withdrawal stalls.
+- `#stimulants-cannabis`: cannabis, cocaine and other stimulants, merged into one chart because the UK source base is thin (NICE CG51, 2007, and the 2017 Orange Book) and the primary-care actions are the same: ask, brief intervention, harm reduction, referral for psychosocial treatment; no substitute or licensed medicine.
+- `#gambling`: gambling-related harms (NICE NG248): suicide risk first, who to ask, initial help and self-exclusion, NHS triage and self-referral, treatment (group CBT; naltrexone only started by a specialist), relapse.
+
+Merged, updated or dropped rather than duplicated:
+- Obesity: no new chart. The existing `chart3.html#obesity` was updated instead. NG246 (last updated 8 January 2026) has replaced CG189, CG43 and PH53, and the chart already followed NG246. The obesity technology appraisals did change the GP prescribing position, but only for tirzepatide (TA1026): it can be prescribed in primary care in NHS England's phased cohorts (Year 2, 2026/27: Cohorts I and II). Semaglutide (TA875) and liraglutide (TA664) remain specialist-service medicines. Step 4 now gives NHS England's definitions of qualifying comorbidities and its conditions for primary-care prescribing: mandatory wraparound care, monthly face-to-face appointments during titration, and structured medication reviews for 12 months. Step 7 now gives the NG246 1.18.1–1.18.4 surgery referral criteria with recommendation numbers. Step 8 adds that there is no stopping rule.
+- Alcohol: no new chart; `chart13.html#alcohol` was extended from 4 to 7 steps. The new steps cover brief advice and extended brief intervention (CKS), a withdrawal-setting, chlordiazepoxide and thiamine step (BNF, DHSC 2025 alcohol treatment guidelines), and a referral, DVLA and mental health step. Disulfiram and nalmefene were added to the relapse-prevention step (BNF, DHSC), and Wernicke's and lower admission thresholds to step 1 (CKS).
+- Smoking: no new chart; `chart13.html#smoking` gained step 5 for pregnancy and the year after birth (NG209 1.18–1.20): carbon monoxide testing, opt-out referral, NRT and incentives.
+- The directory group "Alcohol and smoking" is now "Alcohol, drugs, smoking and gambling" (6 entries).
+
+Marked Unresolved (both positions shown, no recommendation made):
+- Supervised consumption of opioid substitution treatment: TA114 and CKS say at least the first 3 months; DHSC 2024 says individualised, with buprenorphine possibly unsupervised from the start.
+- Benzodiazepine reduction rates differ between CKS, Ashton, Maudsley, BNF and Department of Health schedules.
+- Benzodiazepine withdrawal adjuncts: BNF says avoid adding beta-blockers, antidepressants and antipsychotics; CKS allows propranolol, antidepressants or melatonin in defined situations.
+- Alcohol community-withdrawal AUDIT threshold: CG115 says 20 or more; DHSC says over 20.
+- Thiamine prophylaxis doses differ between DHSC (50 mg four times daily; IM for high risk), BNF and CKS.
+
+Gaps left as gaps: the BNF methadone text supplied for checking had its three starting-dose lines without indication headings, so methadone starting doses are cited to the Orange Book (4.4.7.1) only; lofexidine has no licensed medicine listed in the BNF, so no dose is shown. BNF and CKS pages could not be fetched from the review environment; their text was supplied by the site owner from the live pages on 8 December 2026.
+
 ## 8 December 2026: service worker fixes for the phone app
 
 Part of the same owner-approved phone app change.
