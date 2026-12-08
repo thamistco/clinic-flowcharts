@@ -1,3 +1,11 @@
+## 8 December 2026: service worker fixes for the phone app
+
+Part of the same owner-approved phone app change.
+
+- Cache cleanup on update is now limited to this app's own `pcp-` cache prefix, so other apps sharing this GitHub Pages origin keep their caches.
+- A page served from the offline cache now shows a clear "OFFLINE COPY" notice at the top, saying it may be out of date.
+- A page that was never cached now shows an explicit "You are offline" message instead of silently showing the home page.
+
 ## 8 December 2026: installable phone app and site logo
 
 Approved by the site owner, 8 December 2026, to go live without a review round.
