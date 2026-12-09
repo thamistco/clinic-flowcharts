@@ -1,3 +1,30 @@
+## 9 December 2026: second verification pass on the addiction, alcohol and obesity charts
+
+AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. Requested by the site owner, 9 December 2026, with the same publish waiver.
+
+Sources re-opened 9 December 2026: NICE TA114, CG51, CG115, CG100, NG215, NG248, NG246, NG209 and TA1026 overview pages; DHSC Clinical guidelines for alcohol treatment chapters 10 and 11 (published 28 November 2025, updated 1 December 2026); DHSC medicine choices in opioid substitution treatment (27 December 2024); the RMOC long-acting buprenorphine listing.
+
+Changes:
+- `chart17.html#opioid-dependence` step 5: TA114's review status added (NICE last reviewed it 29 February 2016 and found nothing new). The supervision conflict with DHSC 2024 stays Unresolved because both documents are current. Long-acting buprenorphine: the DHSC page still promises guidance "in 2025" and none has been published; the RMOC buprenorphine long-acting injection guidance is now cited as the only England-wide reference in the meantime.
+- `chart17.html#benzodiazepines` step 4: the reduction-rate box now leads with NICE's position (NG215 1.5.11 and 1.5.14: proportional, stepwise, applied flexibly). The numeric schedules stay Unresolved, and the box notes that the BNF mainly uses fixed 1–2 mg steps while the others are proportional. Step 6 now points to group CBT (1.5.23). 1.5.21 and 1.5.22 were already on the chart.
+- `chart13.html#alcohol` step 5:
+  - Names the DHSC document and its dates.
+  - Adds the DHSC 11.5.1 criteria for offering an assessment for assisted withdrawal: over 15 units a day, or AUDIT over 20, or under 15 units with previous significant withdrawal.
+  - Adds DHSC's advice to seek specialist advice for pregnant people, young people, older people, people with liver disease and people with concurrent drug use or mental health conditions.
+  - Adds CG115 1.3.4.6 (a lower inpatient threshold for vulnerable groups) and 1.3.7.5 (inpatient care for 10 to 17 year olds).
+  - The AUDIT conflict stays Unresolved; the box now says the two documents differ only at a score of exactly 20.
+  - Thiamine is now shown as regimens for different purposes: DHSC prophylaxis (50 mg four times daily; IM 200–300 mg for high risk) and BNF treatment of deficiency. The remaining conflict on the oral prophylactic dose (CG100 and CKS use the BNF range; DHSC uses 200 mg a day) stays Unresolved. The chart notes that NICE's page for CG100 says it is being updated (surveillance decision, 23 January 2019).
+  - Source labels now carry CG115's last-reviewed date (19 July 2019) and CG100's update status.
+- `chart3.html#obesity` step 8: adds the orlistat stopping rule (stop after 12 weeks if at least 5% of the initial weight has not been lost; NG246 table 1, citing the orlistat SPC). The second pass found this was missing.
+- EMIS: the alcohol prompts gain the under-15-units criterion and a specialist-advice line; the opioid prompt sources gain RMOC. Directory card and sources.json updated to match.
+
+Second pass, no change needed:
+- These were checked against the owner captures and live NICE and DHSC text: every dose, threshold and recommendation number on the opioid, benzodiazepine, stimulant, gambling, alcohol and smoking-pregnancy steps; the obesity TA1026, NHS England, NG246 surgery and stopping thresholds; NG246 1.9.8 (waist-to-height ratio below BMI 35); TA664; TA1152; NG209 1.12.4 and 1.12.5.
+- The gambling chart already asks at health checks and registration (NG248 1.1.2).
+
+Not re-checkable in this pass:
+- The BNF smoking-medicine doses (chart13 smoking step 3) and the Wegovy SmPC escalation (chart3 obesity step 5). Those captures are not held here; both were checked when first added.
+
 ## 8 December 2026: methadone starting doses now cited to the BNF
 
 The site owner confirmed the BNF indication headings for the three methadone starting-dose lines (adjunct in treatment of opioid dependence; if tolerance low or not known; if tolerance high, under expert supervision). `chart17.html#opioid-dependence` step 5 now cites the BNF for 10–30 mg, 10–20 mg and up to 40 mg daily alongside the Orange Book (4.4.7.1), which gives the same ranges, and the gap note is removed.

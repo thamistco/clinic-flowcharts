@@ -1521,7 +1521,7 @@
   ],
   "category": "Long-term care",
   "link_check": "Selected clinical claims and UK source scope checked by automated comparison 19 November 2026; not clinical validation",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "review_copy": "chart3.html#obesity",
   "patient_information": [
    {
@@ -3893,7 +3893,7 @@
   ],
   "category": "Long-term care",
   "link_check": "Step wording and numbers checked by automated comparison 24 November 2026; not clinical validation",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "review_copy": "chart13.html#alcohol",
   "patient_information": [
    {
@@ -4719,11 +4719,11 @@
     "url": "https://cks.nice.org.uk/topics/opioid-dependence/"
    },
    {
-    "title": "NICE TA114 methadone and buprenorphine for the management of opioid dependence, 1.1–1.3 (published January 2007)",
+    "title": "NICE TA114 methadone and buprenorphine for the management of opioid dependence, 1.1–1.3 (published January 2007; last reviewed 29 February 2016, nothing new found)",
     "url": "https://www.nice.org.uk/guidance/ta114/chapter/1-Recommendations"
    },
    {
-    "title": "NICE CG51 drug misuse in over 16s: psychosocial interventions (published July 2007)",
+    "title": "NICE CG51 drug misuse in over 16s: psychosocial interventions (published July 2007; last reviewed 28 July 2016, no new evidence found)",
     "url": "https://www.nice.org.uk/guidance/cg51/chapter/Recommendations"
    },
    {
@@ -4757,11 +4757,15 @@
    {
     "title": "BNF: lofexidine hydrochloride (text supplied by the site owner from the live page, 8 December 2026)",
     "url": "https://bnf.nice.org.uk/drugs/lofexidine-hydrochloride/"
+   },
+   {
+    "title": "RMOC: buprenorphine long-acting injection guidance (Regional Medicines Optimisation Committee, England; listed by the NHS Medicines Awareness Service, source Specialist Pharmacy Service; opened 9 December 2026)",
+    "url": "https://www.medicinesresources.nhs.uk/rmoc-buprenorphine-long-acting-injection-guidance-1.html"
    }
   ],
   "category": "Long-term care",
   "link_check": "Step wording and every number checked by automated comparison against the cited sources 8 December 2026; not clinical validation",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "review_copy": "chart17.html#opioid-dependence",
   "patient_information": [
    {
@@ -4815,7 +4819,7 @@
   ],
   "category": "Long-term care",
   "link_check": "Step wording and every number checked by automated comparison against the cited sources 8 December 2026; not clinical validation",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "review_copy": "chart17.html#benzodiazepines",
   "patient_information": [
    {
@@ -4839,7 +4843,7 @@
   "link": "https://www.nice.org.uk/guidance/cg51",
   "resources": [
    {
-    "title": "NICE CG51 drug misuse in over 16s: psychosocial interventions (published July 2007)",
+    "title": "NICE CG51 drug misuse in over 16s: psychosocial interventions (published July 2007; last reviewed 28 July 2016, no new evidence found)",
     "url": "https://www.nice.org.uk/guidance/cg51/chapter/Recommendations"
    },
    {
@@ -4849,7 +4853,7 @@
   ],
   "category": "Long-term care",
   "link_check": "Step wording and every number checked by automated comparison against the cited sources 8 December 2026; not clinical validation",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "review_copy": "chart17.html#stimulants-cannabis",
   "patient_information": [
    {
@@ -4883,7 +4887,7 @@
   ],
   "category": "Long-term care",
   "link_check": "Step wording and every number checked by automated comparison against the cited sources 8 December 2026; not clinical validation",
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "review_copy": "chart17.html#gambling",
   "patient_information": [
    {
