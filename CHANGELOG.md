@@ -1,3 +1,11 @@
+## 9 December 2026: BNF re-check of smoking medicines and semaglutide
+
+AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. The site owner supplied the live BNF varenicline, cytisinicline, bupropion, nicotine and semaglutide pages (9 December 2026).
+
+- `chart13.html#smoking` step 3: every dose, maximum, contraindication and caution matches the BNF. The only change is that varenicline can be started up to a maximum of 5 weeks before the target stop date.
+- `chart3.html#obesity` step 5: the BNF confirms the escalation steps (0.25, 0.5, 1 and 1.7 mg for at least 4 weeks each, if tolerated, to 2.4 mg). It also confirms that 7.2 mg applies only to weight management at BMI 30 or more, and how to give the three-injection form (5 cm apart, new needle each time). Added: the BNF now also lists Wegovy tablets (maintenance 25 mg once daily). Their NHS commissioning is marked UNVERIFIED.
+- `chart3.html#obesity` step 10: Wegovy contraception now says "during and for at least 2 months after stopping" (BNF). Breastfeeding is marked as a SOURCE CONFLICT, unresolved: the SmPC says do not use; for the injection, the BNF says specialist sources indicate it is probably compatible.
+
 ## 9 December 2026: second verification pass on the addiction, alcohol and obesity charts
 
 AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. Requested by the site owner, 9 December 2026, with the same publish waiver.
