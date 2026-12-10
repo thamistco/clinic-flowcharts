@@ -419,6 +419,11 @@
     "name": "NHS: Where to get contraception",
     "url": "https://www.nhs.uk/contraception/where-to-get-contraception/",
     "checked": "21 November 2026"
+   },
+   {
+    "name": "NHS: Choosing a method of contraception",
+    "url": "https://www.nhs.uk/contraception/choosing-contraception/",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#contraception",
@@ -2804,6 +2809,11 @@
     "name": "NHS: falls",
     "url": "https://www.nhs.uk/conditions/falls/",
     "checked": "21 November 2026"
+   },
+   {
+    "name": "Age UK: Staying steady guide",
+    "url": "https://www.ageuk.org.uk/information-advice/health-wellbeing/exercise/staying-steady-download-page/",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#falls",
@@ -3354,6 +3364,11 @@
     "name": "NHS: Pulmonary embolism",
     "url": "https://www.nhs.uk/conditions/pulmonary-embolism/",
     "checked": "24 November 2026"
+   },
+   {
+    "name": "NHS: Anticoagulant medicines",
+    "url": "https://www.nhs.uk/medicines/anticoagulants/",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#dvt-pe",
@@ -3412,6 +3427,11 @@
     "name": "NHS: Fainting",
     "url": "https://www.nhs.uk/symptoms/fainting/",
     "checked": "24 November 2026"
+   },
+   {
+    "name": "GOV.UK (DVLA): Blackouts, fainting and driving",
+    "url": "https://www.gov.uk/blackouts-and-driving",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#blackout",
@@ -3483,9 +3503,9 @@
   "review_copy": "chart10.html#constipation-child",
   "patient_information": [
    {
-    "name": "NHS: Constipation",
-    "url": "https://www.nhs.uk/conditions/constipation/",
-    "checked": "24 November 2026"
+    "name": "ERIC: Advice for children with constipation (PDF)",
+    "url": "https://eric.org.uk/wp-content/uploads/2026/01/Advice-for-children-with-constipation-2026.pdf",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#constipation-child",
@@ -3876,6 +3896,11 @@
     "name": "NHS: Prostate cancer",
     "url": "https://www.nhs.uk/conditions/prostate-cancer/",
     "checked": "24 November 2026"
+   },
+   {
+    "name": "Prostate Cancer UK: PSA blood test",
+    "url": "https://prostatecanceruk.org/prostate-information-and-support/prostate-tests/psa-blood-test",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#prostate-psa",
@@ -4667,6 +4692,11 @@
     "name": "NHS: Annual health checks (learning disability)",
     "url": "https://www.nhs.uk/conditions/learning-disabilities/annual-health-checks/",
     "checked": "24 November 2026"
+   },
+   {
+    "name": "Mencap: Annual health checks (Easy Read)",
+    "url": "https://www.mencap.org.uk/easyread/annual-health-checks",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#learning-disability",
