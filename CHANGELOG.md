@@ -1,3 +1,19 @@
+## 10 December 2026: review notices and seven patient links
+
+Safety notices and patient information only. No clinical step, EMIS prompt line, dose or treatment text changed. AI-assisted change; no page has been clinically signed off.
+
+- Every page banner now says the charts and EMIS prompts are AI-assisted summaries with known gaps and unresolved source differences, and that no page has been clinically signed off. The full disclaimer behind "More" is unchanged.
+- `chart9.html#sepsis-adult` and `#dvt-pe`, their directory cards and EMIS templates: a review warning says the material is incomplete and points to NICE NG253 Table 1 or NICE NG158 and the applicable local pathway. The DVT/PE warning also states that NG158 does not cover pregnancy or people under 18. In EMIS the warning is also the first line of the copied template text.
+- Patient links added on each chart, its directory card and `sources.json` (checked 10 December 2026):
+  - `chart10.html#constipation-child`: ERIC advice for children with constipation (PDF), replacing the adult-only NHS constipation page on this route. Labelled for use after assessment; follow the child's own prescriber; not a dosing plan.
+  - `chart7.html#falls`: Age UK Staying steady guide.
+  - `chart12.html#prostate-psa`: Prostate Cancer UK PSA blood test.
+  - `chart15.html#learning-disability`: Mencap Easy Read annual health checks.
+  - `chart.html#contraception`: NHS choosing a method of contraception.
+  - `chart9.html#dvt-pe`: NHS anticoagulant medicines, only for people already prescribed one.
+  - `chart9.html#blackout`: GOV.UK (DVLA) blackouts, fainting and driving.
+- Copies of templates already pasted into EMIS, and offline copies of the app, do not update automatically.
+
 ## 10 December 2026: exercise leaflets and videos for MSK problems
 
 Patient information only; no clinical content changed. Requested by the site owner. Every link was opened on 10 December 2026. Review dates are shown where the publisher gives one.
