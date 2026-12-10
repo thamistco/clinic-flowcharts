@@ -1,3 +1,36 @@
+## 10 December 2026: exercise leaflets and videos for MSK problems
+
+Patient information only; no clinical content changed. Requested by the site owner. Every link was opened on 10 December 2026. Review dates are shown where the publisher gives one.
+
+Added to "Patient information to share" on each chart, on its directory card and in `sources.json`. Every item is labelled as an exercise leaflet, page or video.
+- `chart.html#back-pain` (3):
+  - NHS back stretches video with exercises and stretches. The old "exercises for back pain" page now redirects to the NHS back pain page. The video's own review date (November 2026) has passed, and this is flagged.
+  - East Sussex MSK lower back pain videos.
+  - Arthritis UK exercises for the back.
+- `chart.html#knee` (6):
+  - East Sussex MSK hip and knee exercises.
+  - East Sussex MSK hip and knee osteoarthritis exercise sheet and planner (PDF, review May 2027).
+  - Versus Arthritis knee pain exercise sheet (PDF).
+  - East Sussex MSK patellofemoral pain leaflet (PDF).
+  - East Sussex MSK knee page.
+  - Arthritis UK knee exercises.
+- `chart.html#shoulder` (3):
+  - East Sussex MSK shoulder and elbow page.
+  - BESS subacromial shoulder pain exercise booklet (PDF).
+  - Arthritis UK shoulder exercises.
+- `chart.html#osteoarthritis` (3):
+  - The hip and knee osteoarthritis exercise sheet (PDF).
+  - East Sussex MSK hip and knee exercises.
+  - Arthritis UK exercises for healthy joints hub.
+- `chart4.html#joint-pain` (5):
+  - Arthritis UK hub.
+  - East Sussex MSK hip page.
+  - Gluteal tendinopathy leaflet (PDF, review June 2027).
+  - East Sussex MSK foot and ankle page.
+  - East Sussex MSK hand and wrist page.
+
+Not used: `eastsussexmsk.nhs.uk/shoulder/` is an empty "Shoulder and Elbow Service Leaflet" page with no content, so the shoulder and elbow page was used instead. Arthritis UK per-joint pages are linked on the arthritis-uk.org domain, which matches the site's other Arthritis UK links. The suggested versusarthritis.org hub address serves the same Arthritis UK content.
+
 ## 10 December 2026: OST supervision wording agreed (opioid dependence step 5)
 
 AI-assisted review, not clinical sign-off; automated source checks only. Wording agreed between two AI reviewers from the primary sources, not clinician-agreed.

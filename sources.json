@@ -251,6 +251,21 @@
     "name": "Arthritis UK: back pain",
     "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/back-pain/",
     "checked": "21 November 2026"
+   },
+   {
+    "name": "Exercise video (NHS): back stretches, with exercises and stretches for back pain",
+    "url": "https://www.nhs.uk/conditions/back-pain/#self-care",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise videos (East Sussex MSK): lower back pain talks, including simple exercises demonstrated",
+    "url": "https://eastsussexmsk.nhs.uk/lower-back-pain/",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise page (Arthritis UK): exercises for the back, with a video",
+    "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/exercises-for-the-back/",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#back-pain",
@@ -568,6 +583,21 @@
     "name": "East Sussex MSK: Healthy Hips and Knees booklet",
     "url": "https://eastsussexmsk.nhs.uk/healthy-hips-and-knees/",
     "checked": "21 November 2026"
+   },
+   {
+    "name": "Exercise leaflet (East Sussex MSK, PDF): exercising with hip and knee osteoarthritis, exercise sheet and planner",
+    "url": "https://eastsussexmsk.nhs.uk/wp-content/uploads/2026/06/Patient-Information-Hip-and-Knee-OA-Exercise-Sheet-and-Planner-ESMSK-leaflet.pdf",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise videos (East Sussex MSK): eight hip and knee exercises, with how often to do them",
+    "url": "https://eastsussexmsk.nhs.uk/hip-and-knee-exercises/",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise pages (Arthritis UK): exercises for healthy joints, one page per joint, with videos",
+    "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#osteoarthritis",
@@ -647,6 +677,21 @@
     "name": "Arthritis UK: shoulder pain",
     "url": "https://www.arthritis-uk.org/information-and-support/understanding-arthritis/conditions/shoulder-pain/",
     "checked": "21 November 2026"
+   },
+   {
+    "name": "Exercise leaflets and links (East Sussex MSK): shoulder and elbow page",
+    "url": "https://eastsussexmsk.nhs.uk/shoulder-and-elbow/",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise leaflet (BESS, PDF hosted by East Sussex MSK): subacromial shoulder pain exercise booklet",
+    "url": "https://eastsussexmsk.nhs.uk/wp-content/uploads/2025/09/Subacromial-Shoulder-Pain-BESS.pdf",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise page (Arthritis UK): exercises for the shoulders, with a video",
+    "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/exercises-for-the-shoulders/",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#shoulder",
@@ -693,6 +738,36 @@
     "name": "East Sussex MSK: making a decision about knee osteoarthritis (PDF)",
     "url": "https://eastsussexmsk.nhs.uk/wp-content/uploads/2022/08/Making-a-decision-about-knee-osteoarthritis.pdf",
     "checked": "21 November 2026"
+   },
+   {
+    "name": "Exercise videos (East Sussex MSK): eight hip and knee exercises, with how often to do them",
+    "url": "https://eastsussexmsk.nhs.uk/hip-and-knee-exercises/",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise leaflet (East Sussex MSK, PDF): exercising with hip and knee osteoarthritis, exercise sheet and planner",
+    "url": "https://eastsussexmsk.nhs.uk/wp-content/uploads/2026/06/Patient-Information-Hip-and-Knee-OA-Exercise-Sheet-and-Planner-ESMSK-leaflet.pdf",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise leaflet (Versus Arthritis, PDF hosted by East Sussex MSK): knee pain information and exercise sheet",
+    "url": "https://eastsussexmsk.nhs.uk/wp-content/uploads/2025/09/Knee-pain-exercise-sheet-Versus-Arthrits.pdf",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise leaflet (East Sussex MSK, PDF): patellofemoral (front of knee) pain",
+    "url": "https://eastsussexmsk.nhs.uk/wp-content/uploads/2026/06/Patient-Information-Patellofemoral-Pain.pdf",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise sheets and video (East Sussex MSK): knee page",
+    "url": "https://eastsussexmsk.nhs.uk/knee/",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise page (Arthritis UK): exercises for the knees, with a video",
+    "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/exercises-for-the-knees/",
+    "checked": "10 December 2026"
    }
   ],
   "emis_template": "emis.html#knee",
@@ -2267,6 +2342,31 @@
     "name": "NHS trust: gout and CPP crystal arthritis",
     "url": "https://www.uhbristol.nhs.uk/patients-and-visitors/your-hospitals/bristol-royal-infirmary/what-we-do/rheumatology/conditions-we-treat/gout-and-pseudogout/",
     "checked": "21 November 2026"
+   },
+   {
+    "name": "Exercise pages (Arthritis UK): exercises for healthy joints, one page per joint, with videos",
+    "url": "https://www.arthritis-uk.org/information-and-support/living-with-arthritis/health-and-wellbeing/exercising-with-arthritis/exercises-for-healthy-joints/",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise leaflets (East Sussex MSK): hip page, including lateral hip pain",
+    "url": "https://eastsussexmsk.nhs.uk/hip/",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise leaflet (East Sussex MSK, PDF): gluteal tendinopathy (pain on the outside of the hip)",
+    "url": "https://eastsussexmsk.nhs.uk/wp-content/uploads/2026/06/Patient-Information-Gluteal-Tendinopathy.pdf",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise sheets (East Sussex MSK): foot and ankle page, including ankle sprain and plantar heel pain",
+    "url": "https://eastsussexmsk.nhs.uk/foot-and-ankle/",
+    "checked": "10 December 2026"
+   },
+   {
+    "name": "Exercise leaflets (East Sussex MSK): hand and wrist page, including finger, thumb and carpal tunnel exercises",
+    "url": "https://eastsussexmsk.nhs.uk/hand-and-wrist/",
+    "checked": "10 December 2026"
    }
   ],
   "page_type": "clinical review",
