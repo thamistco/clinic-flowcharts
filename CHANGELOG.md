@@ -1,3 +1,16 @@
+## 10 December 2026: agreed handling of five source differences (second reviewer liaison)
+
+AI-assisted review, not clinical sign-off; automated source checks only; every change needs review by a qualified UK clinician. Positions were agreed between two AI reviewers working from the primary sources. They are not clinician-agreed.
+
+- `chart17.html#benzodiazepines` step 4 is no longer marked Unresolved. NICE NG215 (published 20 April 2022) sets the rule: a slow, stepwise, proportionate reduction (1.5.11), with any published schedule applied flexibly (1.5.14). The CKS, Ashton, Maudsley, Department of Health and BNF schedules are now labelled as published examples to apply flexibly, not as conflicting rules.
+- `chart17.html#benzodiazepines` step 6 is no longer marked Unresolved. The step gives NG215 1.5.21 to 1.5.23 as the rule, and notes that NG215 counts antidepressants as medicines associated with withdrawal symptoms. CKS (May 2024) options are shown in their narrow scopes: propranolol only if other measures fail, melatonin for insomnia, and an antidepressant only for coexisting or emerging depression or panic disorder, treated in its own right (1.5.15) and never to treat withdrawal symptoms. The BNF's "avoid where possible" fits with this.
+- `chart13.html#alcohol` step 5 is no longer marked Unresolved.
+  - AUDIT: the difference at a score of exactly 20 is kept visible. Practical rule added: anyone drinking over 15 units a day meets both sources, and someone who scores exactly 20 and drinks 15 units a day or less is offered the assessment.
+  - Thiamine: DHSC 10.4.3 is now the stated prophylaxis regimen, as the newest and most specific UK source. Lower risk: 50 mg orally 4 times daily. High risk: consider IM 200–300 mg daily for at least 3 days, following the local pathway. DHSC's note on oral absorption (saturated at 5 to 10 mg per dose) is added. CG100 and CKS are shown as the older position; NICE says CG100 is being updated. The BNF doses are labelled as treatment of established deficiency.
+  - The step title loses "where UK sources differ". The EMIS prompt is updated to match.
+- `chart3.html#obesity` step 10: for Wegovy while breastfeeding, the SmPC 4.6 licence position now governs GP prescribing (should not be used). The BNF specialist-source view (injection probably compatible) stays as a clearly labelled note.
+- Still Unresolved: OST supervision duration (`chart17.html#opioid-dependence` step 5), pending agreement on wording.
+
 ## 9 December 2026: BNF re-check of smoking medicines and semaglutide
 
 AI-assisted review, not clinical sign-off: every change needs review by a qualified UK clinician. The site owner supplied the live BNF varenicline, cytisinicline, bupropion, nicotine and semaglutide pages (9 December 2026).
