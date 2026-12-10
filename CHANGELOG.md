@@ -1,3 +1,14 @@
+## 10 December 2026: OST supervision wording agreed (opioid dependence step 5)
+
+AI-assisted review, not clinical sign-off; automated source checks only. Wording agreed between two AI reviewers from the primary sources, not clinician-agreed.
+
+- `chart17.html#opioid-dependence` step 5:
+  - The step now leads with current national guidance (DHSC December 2024; Orange Book 4.5.1): supervision decisions are individualised; methadone is usually supervised at the start and until stable; buprenorphine can be unsupervised from the start after assessment, up to 7 days.
+  - The source difference stays visible. NICE TA114 1.3 (2007, last reviewed 2016) and CKS (revised February 2025) give at least 3 months of daily supervised consumption; NICE has confirmed to DHSC that this is the only significant difference.
+  - GP action: follow the specialist service's individualised decision. Where no specialist decision is in place, supervised consumption is the safer default.
+  - The Unresolved badge stays. This is now the only Unresolved item on the addiction, alcohol and obesity charts.
+- Orange Book source labels now include section 4.5.1.
+
 ## 10 December 2026: agreed handling of five source differences (second reviewer liaison)
 
 AI-assisted review, not clinical sign-off; automated source checks only; every change needs review by a qualified UK clinician. Positions were agreed between two AI reviewers working from the primary sources. They are not clinician-agreed.
