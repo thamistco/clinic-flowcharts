@@ -409,7 +409,16 @@
   "name": "Contraception",
   "code": "CoSRH UKMEC 2025",
   "link": "https://cosrh.org/Common/Uploaded%20files/documents/UKMEC_2025.pdf",
-  "resources": [],
+  "resources": [
+   {
+    "title": "MHRA Drug Safety Update: progestogen-containing medicines and meningioma (7 December 2026)",
+    "url": "https://www.gov.uk/drug-safety-update/progestogen-containing-medicines-be-aware-of-a-small-increased-risk-of-meningioma-with-certain-products"
+   },
+   {
+    "title": "CoSRH statement: meningioma and progestogens (4 June 2026)",
+    "url": "https://www.cosrh.org/Common/Uploaded%20files/documents/Statement%20on%20Meningioma%20and%20Contraception.pdf"
+   }
+  ],
   "category": "Acute & other",
   "link_check": "Selected clinical claims and UK source scope checked by automated comparison 19 November 2026; not clinical validation",
   "checked": "2026-11-19",
