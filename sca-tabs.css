@@ -1,0 +1,24 @@
+.sca-tabs{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem 0 .75rem;grid-column:1;font-family:system-ui,sans-serif}
+.sca-tabs button{cursor:pointer;min-height:44px;border:1px solid #507164;border-radius:.5rem;color:#234736;background:#fff;padding:.4rem .85rem;font:inherit;font-weight:650}
+.sca-tabs button[aria-selected=true]{background:#275847;color:#fff}
+.sca-tabs button:focus-visible,.sca-companion:focus-visible,.chart[role=tabpanel]:focus-visible{outline:3px solid #a25212;outline-offset:3px}
+.sca-companion,.route>.sca-inactive{grid-column:1/-1}
+.route>.sca-inactive,.sca-companion[hidden],.chart[role=tabpanel][hidden]{display:none!important}
+.sca-companion{box-sizing:border-box;max-width:54rem;width:100%;min-width:0;padding:clamp(.8rem,3vw,1.55rem);border:1px solid #bbd0c5;border-radius:.85rem;background:#f6fbf8;font:1rem/1.55 system-ui,sans-serif;color:#192c24;overflow-wrap:anywhere}
+.sca-companion h3{margin:.1rem 0 .55rem;font:700 1.35rem/1.25 system-ui,sans-serif}
+.sca-companion h4{margin:1.15rem 0 .45rem;font:700 1.05rem/1.3 system-ui,sans-serif}
+.sca-companion ul,.sca-companion ol{margin:.35rem 0;padding-left:1.55rem}
+.sca-companion li{margin:.3rem 0}
+.sca-companion a{color:#185244;text-decoration:underline}
+.sca-companion .sca-clock{display:grid;gap:.45rem;grid-template-columns:repeat(2,minmax(0,1fr));list-style-type:none;padding:0}
+.sca-companion .sca-clock li{border-left:.22rem solid #4c7b69;background:white;border-radius:.3rem;padding:.55rem .6rem;margin:0}
+.sca-companion .sca-clock strong{display:inline-block;margin-right:.25rem}
+.sca-companion .sca-training{color:#384f44;font-size:.92rem}
+
+@media(max-width:640px){.sca-companion .sca-clock{grid-template-columns:1fr}}
+@media print{.sca-tabs{display:none}.sca-companion .sca-clock li{break-inside:avoid}}
+@media (forced-colors:active){.sca-tabs button[aria-selected=true]{border:2px solid Highlight}}
+.sca-companion .sca-clock{grid-template-columns:1fr;gap:.65rem;padding-left:.7rem;border-left:2px solid #9bb8aa}
+.sca-companion .sca-clock li{position:relative;display:grid;grid-template-columns:minmax(4.8rem,6.2rem) minmax(0,1fr);align-items:baseline;border-left:0;gap:.45rem;background:#fff}
+.sca-companion .sca-clock li::before{content:"";position:absolute;left:-1.04rem;top:1rem;width:.55rem;height:.55rem;background:#34755e;border-radius:50%;border:1px solid #f6fbf8}
+@media(max-width:480px){.sca-companion .sca-clock li{grid-template-columns:1fr;gap:.1rem}}
