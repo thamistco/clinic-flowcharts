@@ -1,3 +1,21 @@
+# 24 December 2026: new SCA and primary care pathways
+
+Added 13 original source-linked practice pathways with a clinical or consultation chart, SCA practice, patient information, and blank EMIS prompts. Added them to search and bumped the cache for the directory. Automated source checks only, not clinician review. The existing chart wording, original SCA panel text and existing prompt contents are unchanged. The RCGP exam blueprint gives broad coverage, not a prediction of stations.
+
+- [Bringing a consultation back on track](chart19.html#redirect-consultation)
+- [Domestic abuse disclosure](chart19.html#domestic-abuse)
+- [Postmenopausal bleeding](chart18.html#postmenopausal-bleeding)
+- [Itch in pregnancy: suspect cholestasis](chart18.html#itch-in-pregnancy)
+- [Visible blood in urine in adults](chart18.html#visible-haematuria)
+- [Postnatal mental health: low mood or urgent illness](chart19.html#postnatal-mental-health)
+- [First presentation of psychosis in an adult](chart19.html#first-psychosis)
+- [Eating disorder: assess physical risk](chart19.html#eating-disorder-physical-risk)
+- [Child safeguarding: respond to a new concern](chart19.html#child-safeguarding)
+- [Capacity and a relative's request for information](chart19.html#capacity-relative-request)
+- [Being open when care goes wrong](chart19.html#professional-candour)
+- [Acute testicular pain: exclude torsion](chart18.html#acute-testicular-pain)
+- [Sudden loss of vision](chart18.html#sudden-vision-loss)
+
 ## 10 December 2026: review notices and seven patient links
 
 Safety notices and patient information only. No clinical step, EMIS prompt line, dose or treatment text changed. AI-assisted change; no page has been clinically signed off.

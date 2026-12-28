@@ -5037,5 +5037,547 @@
   ],
   "emis_template": "emis.html#gambling",
   "status": "new 8 December 2026 - drafted from the cited UK guidance; automated source checks only; not clinical validation"
- }
+ },
+  {
+    "slug": "redirect-consultation",
+    "name": "Bringing a consultation back on track",
+    "code": "RCGP SCA toolkit · GMC",
+    "link": "https://www.rcgp.org.uk/mrcgp-exams/simulated-consultation-assessment/toolkit-data-gathering",
+    "resources": [
+      {
+        "title": "RCGP: SCA toolkit, data gathering and clarifying",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/simulated-consultation-assessment/toolkit-data-gathering"
+      },
+      {
+        "title": "RCGP: SCA toolkit, relating to others",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/simulated-consultation-assessment/toolkit-relating-others"
+      },
+      {
+        "title": "RCGP: SCA toolkit, global skills including structuring",
+        "url": "https://www.rcgp.org.uk/mrcgp-exams/simulated-consultation-assessment/toolkit-global-skills"
+      },
+      {
+        "title": "GMC: partnership and communication",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-2-patients-partnership-and-communication"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart19.html#redirect-consultation",
+    "patient_information": [
+      {
+        "name": "NHS: what to ask your doctor",
+        "url": "https://www.nhs.uk/nhs-services/gps/what-to-ask-your-doctor/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#redirect-consultation",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "domestic-abuse",
+    "name": "Domestic abuse disclosure",
+    "code": "NICE PH50 · GMC",
+    "link": "https://www.nice.org.uk/guidance/ph50/chapter/recommendations",
+    "resources": [
+      {
+        "title": "NICE PH50: private enquiry, response and information sharing",
+        "url": "https://www.nice.org.uk/guidance/ph50/chapter/recommendations"
+      },
+      {
+        "title": "NICE CKS: managing disclosure in primary care",
+        "url": "https://cks.nice.org.uk/topics/domestic-abuse/management/managing-domestic-abuse/"
+      },
+      {
+        "title": "GMC: disclosures to protect patients and others",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosures-for-the-protection-of-patients-and-others"
+      },
+      {
+        "title": "Department of Health and Social Care: health professionals and domestic abuse",
+        "url": "https://www.gov.uk/government/publications/domestic-abuse-a-resource-for-health-professionals"
+      },
+      {
+        "title": "DfE: English child information sharing duty for practitioners",
+        "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children/information-sharing-duty-practitioners-guide"
+      },
+      {
+        "title": "NHS England Digital: online records and safety from domestic abuse",
+        "url": "https://digital.nhs.uk/services/nhs-app/clinical-safety-and-safeguarding/safeguarding-vulnerable-people/supporting-victims-and-survivors-of-domestic-or-sexual-abuse"
+      },
+      {
+        "title": "IFAS: non-fatal strangulation in acute care, 2025 edition, review date passed",
+        "url": "https://ifas.org.uk/wp-content/uploads/2025/07/Guidelines_AcuteEmergency_Jul25.pdf"
+      },
+      {
+        "title": "Sheffield: local example of medical triage after strangulation",
+        "url": "https://www.sheffield.gov.uk/sites/default/files/2026-07/sheffield-nfs-pathway-2026.pdf"
+      },
+      {
+        "title": "NHS England: safeguarding and proxy access",
+        "url": "https://www.england.nhs.uk/long-read/safeguarding/"
+      },
+      {
+        "title": "DfE: information sharing duty statutory guidance applying to GPs in England",
+        "url": "https://assets.publishing.service.gov.uk/media/6aa2a5b1c5796a7a179c665a/Information_sharing_duty_statutory_guidance.pdf"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart19.html#domestic-abuse",
+    "patient_information": [
+      {
+        "name": "NHS: getting help for domestic abuse, only share if safe",
+        "url": "https://www.nhs.uk/live-well/getting-help-for-domestic-violence/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#domestic-abuse",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "postmenopausal-bleeding",
+    "name": "Postmenopausal bleeding",
+    "code": "NICE NG12 · BMS",
+    "link": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer",
+    "resources": [
+      {
+        "title": "NICE NG12: endometrial cancer recommendations",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer"
+      },
+      {
+        "title": "BMS joint guideline: HRT bleeding, Table 1 and investigation sections",
+        "url": "https://thebms.org.uk/wp-content/uploads/2026/11/01-NEW-BMS-GUIDELINE-Management-of-unscheduled-bleeding-HRT-SEPT2026-C.pdf"
+      },
+      {
+        "title": "NICE NG12: explaining, sending and tracking a cancer referral",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-on-patient-support-safety-netting-and-the-diagnostic-process"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart18.html#postmenopausal-bleeding",
+    "patient_information": [
+      {
+        "name": "NHS: post-menopausal bleeding",
+        "url": "https://www.nhs.uk/symptoms/post-menopausal-bleeding/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#postmenopausal-bleeding",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "itch-in-pregnancy",
+    "name": "Itch in pregnancy: suspect cholestasis",
+    "code": "RCOG · NHS",
+    "link": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/intrahepatic-cholestasis-of-pregnancy",
+    "resources": [
+      {
+        "title": "RCOG: presentation, testing, referral and follow-up",
+        "url": "https://www.rcog.org.uk/for-the-public/browse-our-patient-information/intrahepatic-cholestasis-of-pregnancy"
+      },
+      {
+        "title": "RCOG: Green-top Guideline No. 43 summary",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/intrahepatic-cholestasis-of-pregnancy-green-top-guideline-no-43"
+      },
+      {
+        "title": "NHS: pre-eclampsia warning signs and assessment",
+        "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart18.html#itch-in-pregnancy",
+    "patient_information": [
+      {
+        "name": "NHS: when to call about changes in fetal movements",
+        "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+        "checked": "24 December 2026"
+      },
+      {
+        "name": "NHS: itching in pregnancy",
+        "url": "https://www.nhs.uk/pregnancy/complications/itching-and-intrahepatic-cholestasis/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#itch-in-pregnancy",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "visible-haematuria",
+    "name": "Visible blood in urine in adults",
+    "code": "NICE NG12 · NHS",
+    "link": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer",
+    "resources": [
+      {
+        "title": "NICE NG12: bladder and renal cancer",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer"
+      },
+      {
+        "title": "NHS Cornwall: haematuria referral pathway example",
+        "url": "https://rms.cornwall.nhs.uk/primary_care_clinical_referral_criteria/rms/primary_care_clinical_referral_criteria/urology/haematuria"
+      },
+      {
+        "title": "BAUS: acute haematuria and clot retention",
+        "url": "https://www.baus.org.uk/trainees/visible_haematuria.aspx"
+      },
+      {
+        "title": "NHS Ayrshire and Arran: emergency vs outpatient haematuria routing example",
+        "url": "https://www.rightdecisions.scot.nhs.uk/refhelp-nhs-ayrshire-and-arran/urology/haematuria-visible/"
+      },
+      {
+        "title": "NHS Scotland: bladder and kidney cancer referral criteria",
+        "url": "https://www.rightdecisions.scot.nhs.uk/scottish-referral-guidelines-srgs-for-suspected-cancer/urological-cancers/bladder-and-kidney-cancer/"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart18.html#visible-haematuria",
+    "patient_information": [
+      {
+        "name": "NHS: blood in urine",
+        "url": "https://www.nhs.uk/symptoms/blood-in-urine/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#visible-haematuria",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "postnatal-mental-health",
+    "name": "Postnatal mental health: low mood or urgent illness",
+    "code": "NICE CG192 · NHS",
+    "link": "https://www.nice.org.uk/guidance/cg192/chapter/recommendations",
+    "resources": [
+      {
+        "title": "NICE CG192: antenatal and postnatal mental health",
+        "url": "https://www.nice.org.uk/guidance/cg192/chapter/recommendations"
+      },
+      {
+        "title": "NHS: sudden confusion and emergency help",
+        "url": "https://www.nhs.uk/symptoms/confusion/"
+      },
+      {
+        "title": "GMC: confidentiality and protection of children",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/protecting-children-and-young-people/confidentiality-and-sharing-information"
+      },
+      {
+        "title": "SIGN 169: risk assessment after birth and urgent red flags",
+        "url": "https://www.rightdecisions.scot.nhs.uk/mental-health-in-pregnancy-and-after-birth-sign-169/recommendations-for-health-and-social-care-professionals/screening-and-assessment/assessment-of-risk-of-suicide/"
+      },
+      {
+        "title": "DVLA: psychiatric fitness to drive in Great Britain",
+        "url": "https://www.gov.uk/guidance/psychiatric-disorders-assessing-fitness-to-drive"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart19.html#postnatal-mental-health",
+    "patient_information": [
+      {
+        "name": "NHS: postnatal depression",
+        "url": "https://www.nhs.uk/mental-health/conditions/postnatal-depression/",
+        "checked": "24 December 2026"
+      },
+      {
+        "name": "NHS: postpartum psychosis",
+        "url": "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#postnatal-mental-health",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "first-psychosis",
+    "name": "First presentation of psychosis in an adult",
+    "code": "NICE CG178 · NHS",
+    "link": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations",
+    "resources": [
+      {
+        "title": "NICE CG178: psychosis and schizophrenia in adults",
+        "url": "https://www.nice.org.uk/guidance/cg178/chapter/recommendations"
+      },
+      {
+        "title": "GMC: disclosures to protect patients and others",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/disclosures-for-the-protection-of-patients-and-others"
+      },
+      {
+        "title": "NHS: sudden confusion",
+        "url": "https://www.nhs.uk/symptoms/confusion/"
+      },
+      {
+        "title": "DVLA: psychiatric fitness to drive in Great Britain",
+        "url": "https://www.gov.uk/guidance/psychiatric-disorders-assessing-fitness-to-drive"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart19.html#first-psychosis",
+    "patient_information": [
+      {
+        "name": "NHS: psychosis",
+        "url": "https://www.nhs.uk/mental-health/conditions/psychosis/overview/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#first-psychosis",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "eating-disorder-physical-risk",
+    "name": "Eating disorder: assess physical risk",
+    "code": "NICE NG69 · RCPsych MEED",
+    "link": "https://www.nice.org.uk/guidance/NG69/chapter/recommendations",
+    "resources": [
+      {
+        "title": "NICE NG69: recognition, risk, monitoring and admission",
+        "url": "https://www.nice.org.uk/guidance/NG69/chapter/recommendations"
+      },
+      {
+        "title": "RCPsych: MEED CR233, December 2025 update, adult risk table and GP summary",
+        "url": "https://www.rcpsych.ac.uk/docs/default-source/improving-care/better-mh-policy/college-reports/college-report-cr233-medical-emergencies-in-eating-disorders-(meed)-guidance.pdf?sfvrsn=2d327483_26"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart19.html#eating-disorder-physical-risk",
+    "patient_information": [
+      {
+        "name": "NHS: eating disorders",
+        "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#eating-disorder-physical-risk",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "child-safeguarding",
+    "name": "Child safeguarding: respond to a new concern",
+    "code": "NICE NG76 · GMC · DfE",
+    "link": "https://www.nice.org.uk/guidance/ng76/chapter/Recommendations",
+    "resources": [
+      {
+        "title": "NICE NG76: child abuse and neglect",
+        "url": "https://www.nice.org.uk/guidance/ng76/chapter/Recommendations"
+      },
+      {
+        "title": "GMC: children, confidentiality and information sharing",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/protecting-children-and-young-people/confidentiality-and-sharing-information"
+      },
+      {
+        "title": "Department for Education: Working Together to Safeguard Children 2026, England",
+        "url": "https://www.gov.uk/government/publications/working-together-to-safeguard-children--2"
+      },
+      {
+        "title": "Children Act 2004: section 16LA, England information sharing duty",
+        "url": "https://www.legislation.gov.uk/ukpga/2004/31/section/16LA"
+      },
+      {
+        "title": "Department for Education: practitioner guide to the information sharing duty",
+        "url": "https://www.gov.uk/government/publications/practitioner-overview-information-sharing-to-safeguard-children/information-sharing-duty-practitioners-guide"
+      },
+      {
+        "title": "NHS England: safeguarding in GP online services",
+        "url": "https://www.england.nhs.uk/long-read/safeguarding/"
+      },
+      {
+        "title": "DfE: information sharing duty statutory guidance applying to GPs in England",
+        "url": "https://assets.publishing.service.gov.uk/media/6aa2a5b1c5796a7a179c665a/Information_sharing_duty_statutory_guidance.pdf"
+      },
+      {
+        "title": "Female Genital Mutilation Act 2003: police notification duty, England and Wales",
+        "url": "https://www.legislation.gov.uk/ukpga/2003/31/section/5B"
+      },
+      {
+        "title": "GOV.UK: mandatory FGM reporting procedure",
+        "url": "https://www.gov.uk/government/publications/mandatory-reporting-of-female-genital-mutilation-procedural-information/mandatory-reporting-of-female-genital-mutilation-procedural-information-accessible-version"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart19.html#child-safeguarding",
+    "patient_information": [
+      {
+        "name": "GOV.UK: report child abuse",
+        "url": "https://www.gov.uk/report-child-abuse",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#child-safeguarding",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "capacity-relative-request",
+    "name": "Capacity and a relative's request for information",
+    "code": "GMC · Mental Capacity Act",
+    "link": "https://www.gov.uk/government/publications/health-and-social-care-workers-mental-capacity-act-decisions/making-decisions-about-your-health-welfare-or-finances",
+    "resources": [
+      {
+        "title": "GOV.UK: Mental Capacity Act guide for England and Wales",
+        "url": "https://www.gov.uk/government/publications/health-and-social-care-workers-mental-capacity-act-decisions/making-decisions-about-your-health-welfare-or-finances"
+      },
+      {
+        "title": "GMC: mental capacity",
+        "url": "https://www.gmc-uk.org/professional-standards/ethical-hub/mental-capacity"
+      },
+      {
+        "title": "GMC: using and disclosing information for direct care, paragraphs 34–49",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality/using-and-disclosing-patient-information-for-direct-care"
+      },
+      {
+        "title": "UK Supreme Court: A Local Authority v JB, capacity test, paragraphs 65–79",
+        "url": "https://supremecourt.uk/uploads/uksc_2020_0133_judgment_7a2c0eaecd.pdf"
+      },
+      {
+        "title": "NICE NG108: decision making and mental capacity",
+        "url": "https://www.nice.org.uk/guidance/ng108/chapter/recommendations"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart19.html#capacity-relative-request",
+    "patient_information": [
+      {
+        "name": "NHS: Mental Capacity Act",
+        "url": "https://www.nhs.uk/social-care-and-support/making-decisions-for-someone-else/mental-capacity-act/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#capacity-relative-request",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "professional-candour",
+    "name": "Being open when care goes wrong",
+    "code": "GMC duty of candour · CQC",
+    "link": "https://www.gmc-uk.org/professional-standards/the-professional-standards/candour---openness-and-honesty-when-things-go-wrong/being-open-and-honest-with-patients-in-your-care-and-those-close-to-them-when-things-go-wrong",
+    "resources": [
+      {
+        "title": "GMC: being open and honest when care goes wrong",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/candour---openness-and-honesty-when-things-go-wrong/being-open-and-honest-with-patients-in-your-care-and-those-close-to-them-when-things-go-wrong"
+      },
+      {
+        "title": "CQC: England provider duty, Regulation 20",
+        "url": "https://www.cqc.org.uk/guidance-regulation/providers/regulations-service-providers-and-managers/health-social-care-act/regulation-20"
+      },
+      {
+        "title": "CQC: how the statutory duty applies in general practice",
+        "url": "https://www.cqc.org.uk/guidance-regulation/gps/gp-mythbusters/gp-mythbuster-32-duty-candour-general-practice-regulation-20"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart19.html#professional-candour",
+    "patient_information": [
+      {
+        "name": "NHS: how to complain about NHS care",
+        "url": "https://www.nhs.uk/using-the-nhs/about-the-nhs/how-to-complain-to-the-nhs/",
+        "checked": "24 December 2026"
+      },
+      {
+        "name": "Cambridge University Hospitals: hospital patient guide only; GP thresholds and contacts differ",
+        "url": "https://www.cuh.nhs.uk/patient-information/the-duty-of-candour-a-guide-for-patients-families-and-carers/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#professional-candour",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "acute-testicular-pain",
+    "name": "Acute testicular pain: exclude torsion",
+    "code": "BAUS · NHS",
+    "link": "https://www.baus.org.uk/trainees/testicular_torsion.aspx",
+    "resources": [
+      {
+        "title": "BAUS: recognising and managing testicular torsion",
+        "url": "https://www.baus.org.uk/trainees/testicular_torsion.aspx"
+      },
+      {
+        "title": "NHS Scotland: acute scrotal conditions pathway example",
+        "url": "https://www.rightdecisions.scot.nhs.uk/ggc-primary-care/urology/scrotal-conditions/"
+      },
+      {
+        "title": "NHS Thames Valley and Wessex: paediatric torsion routing example, under 16",
+        "url": "https://tvwcypnetworks.nhs.uk/wp-content/uploads/2026/06/TVW-Best-Practice-Guidance-Testicular-Torsion-v2.1.pdf"
+      },
+      {
+        "title": "GIRFT: paediatric torsion pathway, section 3.3",
+        "url": "https://gettingitrightfirsttime.co.uk/wp-content/uploads/2025/12/Paediatric-testicular-torsion-pathway-guide-FINAL-V2-January-2026.pdf"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart18.html#acute-testicular-pain",
+    "patient_information": [
+      {
+        "name": "NHS: testicle pain and emergency advice",
+        "url": "https://www.nhs.uk/conditions/testicle-pain/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#acute-testicular-pain",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "sudden-vision-loss",
+    "name": "Sudden loss of vision",
+    "code": "NHS · NICE NG128",
+    "link": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations",
+    "resources": [
+      {
+        "title": "NICE NG128: recognition and early management of stroke and TIA",
+        "url": "https://www.nice.org.uk/guidance/ng128/chapter/recommendations"
+      },
+      {
+        "title": "NHS Highland: sudden visual loss, local clinical pathway example",
+        "url": "https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/eyes/ophthalmology-emergencies-guidelines/sudden-visual-loss-guidelines/"
+      },
+      {
+        "title": "NICE CKS: managing suspected giant cell arteritis",
+        "url": "https://cks.nice.org.uk/topics/giant-cell-arteritis/management/management/"
+      },
+      {
+        "title": "DVLA: neurological disorders and driving in Great Britain",
+        "url": "https://www.gov.uk/guidance/neurological-disorders-assessing-fitness-to-drive"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 24 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart18.html#sudden-vision-loss",
+    "patient_information": [
+      {
+        "name": "NHS: vision loss",
+        "url": "https://www.nhs.uk/conditions/vision-loss/",
+        "checked": "24 December 2026"
+      },
+      {
+        "name": "GOV.UK: TIA and driving",
+        "url": "https://www.gov.uk/transient-ischaemic-attacks-and-driving",
+        "checked": "24 December 2026"
+      },
+      {
+        "name": "NHS: urgent retinal detachment symptoms",
+        "url": "https://www.nhs.uk/conditions/detached-retina-retinal-detachment/",
+        "checked": "24 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#sudden-vision-loss",
+    "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  }
 ]
