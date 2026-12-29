@@ -7,7 +7,7 @@
    offline now carries a clear "offline copy, may be out of date" banner; a
    page that was never cached offline now shows an explicit offline message
    instead of silently showing the home page. */
-var CACHE = 'pcp-v20261224-sca-expansion';
+var CACHE = 'pcp-v20261228-batch2';
 var CACHE_PREFIX = 'pcp-';
 var SHELL = [
   'index.html',

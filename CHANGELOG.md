@@ -1,5 +1,16 @@
 # 24 December 2026: new SCA and primary care pathways
 
+Added 6 original source-linked practice pathways with a clinical or consultation chart, SCA practice, patient information, and blank EMIS prompts. Added them to search and bumped the cache for the directory. Automated source checks only, not clinician review. The existing chart wording, original SCA panel text and existing prompt contents are unchanged. The RCGP exam blueprint gives broad coverage, not a prediction of stations.
+
+- [Jaundice and abnormal liver results](chart20.html#jaundice-liver)
+- [Reduced fetal movements](chart20.html#reduced-fetal-movements)
+- [Delirium in an older person](chart20.html#delirium-older)
+- [Self-harm and suicide risk in a young person](chart20.html#self-harm-young)
+- [An abnormal cervical screening result](chart20.html#cervical-screening-result)
+- [Pre-conception advice and medicines in pregnancy](chart20.html#preconception-medicines)
+
+# 24 December 2026: new SCA and primary care pathways
+
 Added 13 original source-linked practice pathways with a clinical or consultation chart, SCA practice, patient information, and blank EMIS prompts. Added them to search and bumped the cache for the directory. Automated source checks only, not clinician review. The existing chart wording, original SCA panel text and existing prompt contents are unchanged. The RCGP exam blueprint gives broad coverage, not a prediction of stations.
 
 - [Bringing a consultation back on track](chart19.html#redirect-consultation)
