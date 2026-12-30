@@ -5579,5 +5579,249 @@
     ],
     "emis_template": "emis.html#sudden-vision-loss",
     "status": "Published review draft; not clinically validated. Added 24 December 2026."
+  },
+  {
+    "slug": "jaundice-liver",
+    "name": "Jaundice and abnormal liver results",
+    "code": "NICE CKS · BSG",
+    "link": "https://cks.nice.org.uk/topics/jaundice-in-adults/management/management-of-jaundice-in-adults/",
+    "resources": [
+      {
+        "title": "NICE CKS: jaundice in adults, management",
+        "url": "https://cks.nice.org.uk/topics/jaundice-in-adults/management/management-of-jaundice-in-adults/"
+      },
+      {
+        "title": "NICE CKS: jaundice in adults, how up to date",
+        "url": "https://cks.nice.org.uk/topics/jaundice-in-adults/how-up-to-date-is-this-topic/"
+      },
+      {
+        "title": "BSG: investigation of suspected liver disease in adults, 2026",
+        "url": "https://gut.bmj.com/content/early/2026/12/21/gutjnl-2026-339875"
+      },
+      {
+        "title": "BSG: investigation of suspected liver disease in adults",
+        "url": "https://www.bsg.org.uk/clinical-resource/bsg-guidelines-on-suspected-liver-disease"
+      },
+      {
+        "title": "NICE NG12: suspected cancer referral, jaundice",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer"
+      },
+      {
+        "title": "NICE NG49: non-alcoholic fatty liver disease",
+        "url": "https://www.nice.org.uk/guidance/ng49"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 28 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart20.html#jaundice-liver",
+    "patient_information": [
+      {
+        "name": "NHS: jaundice",
+        "url": "https://www.nhs.uk/conditions/jaundice/",
+        "checked": "28 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#jaundice-liver",
+    "status": "Published review draft; not clinically validated. Added 28 December 2026."
+  },
+  {
+    "slug": "reduced-fetal-movements",
+    "name": "Reduced fetal movements",
+    "code": "RCOG · NHS",
+    "link": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reduced-fetal-movements-green-top-guideline-no-57",
+    "resources": [
+      {
+        "title": "RCOG: reduced fetal movements, Green-top guideline 57, second edition 2026",
+        "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/reduced-fetal-movements-green-top-guideline-no-57"
+      },
+      {
+        "title": "RCOG and BJOG: Green-top 57 second edition, full text",
+        "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1111/1471-0528.70198"
+      },
+      {
+        "title": "All Wales: altered fetal movements guideline, version 2.0, 2026",
+        "url": "https://wisdom.nhs.wales/all-wales-guidelines/all-wales-guidelines/altered-fetal-movements-all-wales/"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 28 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart20.html#reduced-fetal-movements",
+    "patient_information": [
+      {
+        "name": "RCOG: your baby's movements in pregnancy",
+        "url": "https://www.rcog.org.uk/media/uw0nciwo/your-babys-movements-in-pregnancy.pdf",
+        "checked": "28 December 2026"
+      },
+      {
+        "name": "NHS: your baby's movements",
+        "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+        "checked": "28 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#reduced-fetal-movements",
+    "status": "Published review draft; not clinically validated. Added 28 December 2026."
+  },
+  {
+    "slug": "delirium-older",
+    "name": "Delirium in an older person",
+    "code": "NICE CG103 · CKS",
+    "link": "https://cks.nice.org.uk/topics/delirium/",
+    "resources": [
+      {
+        "title": "NICE CKS: delirium",
+        "url": "https://cks.nice.org.uk/topics/delirium/"
+      },
+      {
+        "title": "NICE CKS: delirium management",
+        "url": "https://cks.nice.org.uk/topics/delirium/management/management/"
+      },
+      {
+        "title": "NICE CG103: delirium, prevention, diagnosis and management",
+        "url": "https://www.nice.org.uk/guidance/cg103"
+      },
+      {
+        "title": "NICE CG103: recommendations",
+        "url": "https://www.nice.org.uk/guidance/cg103/chapter/recommendations"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 28 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart20.html#delirium-older",
+    "patient_information": [
+      {
+        "name": "NHS: sudden confusion",
+        "url": "https://www.nhs.uk/conditions/confusion/",
+        "checked": "28 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#delirium-older",
+    "status": "Published review draft; not clinically validated. Added 28 December 2026."
+  },
+  {
+    "slug": "self-harm-young",
+    "name": "Self-harm and suicide risk in a young person",
+    "code": "NICE NG225 · GMC",
+    "link": "https://www.nice.org.uk/guidance/ng225",
+    "resources": [
+      {
+        "title": "NICE NG225: self-harm, assessment and management",
+        "url": "https://www.nice.org.uk/guidance/ng225"
+      },
+      {
+        "title": "NICE NG225: recommendations",
+        "url": "https://www.nice.org.uk/guidance/ng225/chapter/recommendations"
+      },
+      {
+        "title": "NICE CKS: self-harm",
+        "url": "https://cks.nice.org.uk/topics/self-harm/"
+      },
+      {
+        "title": "GMC: protecting children and young people, confidentiality",
+        "url": "https://www.gmc-uk.org/professional-standards/the-professional-standards/protecting-children-and-young-people/confidentiality-and-sharing-information"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 28 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart20.html#self-harm-young",
+    "patient_information": [
+      {
+        "name": "NHS: self-harm",
+        "url": "https://www.nhs.uk/conditions/self-harm/",
+        "checked": "28 December 2026"
+      },
+      {
+        "name": "Samaritans: free 24-hour listening service",
+        "url": "https://www.samaritans.org/",
+        "checked": "28 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#self-harm-young",
+    "status": "Published review draft; not clinically validated. Added 28 December 2026."
+  },
+  {
+    "slug": "cervical-screening-result",
+    "name": "An abnormal cervical screening result",
+    "code": "NICE CKS · NHSE",
+    "link": "https://cks.nice.org.uk/topics/cervical-screening/management/cervical-screening/",
+    "resources": [
+      {
+        "title": "NICE CKS: cervical screening, management",
+        "url": "https://cks.nice.org.uk/topics/cervical-screening/management/cervical-screening/"
+      },
+      {
+        "title": "NICE CKS: cervical screening",
+        "url": "https://cks.nice.org.uk/topics/cervical-screening/"
+      },
+      {
+        "title": "GOV.UK: cervical screening programme and colposcopy management",
+        "url": "https://www.gov.uk/government/publications/cervical-screening-programme-and-colposcopy-management"
+      },
+      {
+        "title": "GOV.UK: providing a quality colposcopy clinic",
+        "url": "https://www.gov.uk/government/publications/cervical-screening-programme-and-colposcopy-management/2-providing-a-quality-colposcopy-clinic"
+      },
+      {
+        "title": "NICE NG12: suspected cancer referral",
+        "url": "https://www.nice.org.uk/guidance/ng12/chapter/recommendations-organised-by-site-of-cancer"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 28 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart20.html#cervical-screening-result",
+    "patient_information": [
+      {
+        "name": "NHS: your cervical screening results",
+        "url": "https://www.nhs.uk/tests-and-treatments/cervical-screening/your-results/",
+        "checked": "28 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#cervical-screening-result",
+    "status": "Published review draft; not clinically validated. Added 28 December 2026."
+  },
+  {
+    "slug": "preconception-medicines",
+    "name": "Pre-conception advice and medicines in pregnancy",
+    "code": "NICE CKS · MHRA",
+    "link": "https://cks.nice.org.uk/topics/pre-conception-advice-management/",
+    "resources": [
+      {
+        "title": "NICE CKS: pre-conception advice and management",
+        "url": "https://cks.nice.org.uk/topics/pre-conception-advice-management/"
+      },
+      {
+        "title": "NICE CKS: pre-conception, how up to date",
+        "url": "https://cks.nice.org.uk/topics/pre-conception-advice-management/how-up-to-date-is-this-topic/"
+      },
+      {
+        "title": "MHRA and GOV.UK: valproate reproductive risks",
+        "url": "https://www.gov.uk/guidance/valproate-reproductive-risks"
+      },
+      {
+        "title": "NICE NG3: diabetes in pregnancy, pre-conception care",
+        "url": "https://www.nice.org.uk/guidance/ng3"
+      },
+      {
+        "title": "BNF: folic acid",
+        "url": "https://bnf.nice.org.uk/drugs/folic-acid/"
+      }
+    ],
+    "category": "Acute & other",
+    "link_check": "Owning sources opened 28 December 2026; automated source checks only; not clinical validation",
+    "checked": "2026-12-24",
+    "review_copy": "chart20.html#preconception-medicines",
+    "patient_information": [
+      {
+        "name": "NHS: folic acid",
+        "url": "https://www.nhs.uk/medicines/folic-acid/",
+        "checked": "28 December 2026"
+      }
+    ],
+    "emis_template": "emis.html#preconception-medicines",
+    "status": "Published review draft; not clinically validated. Added 28 December 2026."
   }
 ]
